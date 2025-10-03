@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Space tourism website</title>
+    <style>
+      body {
+        color: white;
+        background: url(assets/destination/background-destination-desktop.jpg);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: auto;
+        padding: 0;
+        margin: 0;
+        padding-left: 100px;
+        padding-bottom: 50px;
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        margin-top: 30px;
+      }
+      .h-nav {
+        display: flex;
+        gap: 50px;
+        align-items: center;
+        justify-content: center;
+        width: 70%;
+        background: rgba(255, 255, 255, 0.114);
+        backdrop-filter: blur(30px);
+        -webkit-backdrop-filter: blur(30px);
+        height: 80px;
+      }
+      .container {
+        display: flex;
+        margin-top: 5rem;
+      }
+      .container div {
+        flex: 1;
+      }
+      ul {
+        display: flex;
+        gap: 20px;
+        margin-left: 0;
+        padding-left: 0;
+      }
+      li {
+        list-style: none;
+      }
+      span {
+        font-size: 1.5rem;
+      }
+      .h-nav div:hover{
+        border-bottom: 2px white solid;
+        padding-bottom:5px ;
+        transition: 0.2s;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="h-logo">
+        <img width="40px" height="40px" src="assets/shared/logo.svg" alt="" />
+      </div>
+      <div class="h-nav">
+        <div>00 Home</div>
+        <div>01 Destination</div>
+        <div>02 Crew</div>
+        <div>03 Technology</div>
+      </div>
+    </header>
+    <div class="container">
+      <div>
+        <h2>01 Pick your destination</h2>
+        <img
+          width="auto"
+          height="auto"
+          style="margin-top: 50px"
+          src="assets/destination/image-mars.webp"
+          alt=""
+        />
+      </div>
+      <div>
+        <div style="width: 380px; align-self: flex-end">
+          <ul>
+            <li>Moon</li>
+            <li>Mars</li>
+            <li>Europa</li>
+            <li>Titan</li>
+          </ul>
+          <h1 style="font-size: 5rem">Mars</h1>
+          <p style="border-bottom: 1px white solid; padding-bottom: 50px">
+            Don’t forget to pack your hiking boots. You’ll need them <br />
+            to tackle Olympus Mons, the tallest planetary mountain in <br />
+            our solar system. It’s two and a half times the size of <br />
+            Everest!
+          </p>
+
+          <div style="display: flex; gap: 30px">
+            <p>
+              Avg. distance <br />
+              <span>225 mil. km</span>
+            </p>
+            <p>
+              Est. travel time <br />
+              <span>9 months</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
